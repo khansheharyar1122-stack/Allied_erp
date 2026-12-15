@@ -1,0 +1,39 @@
+node_modules/
+.next/
+.env
+.env.local
+.env.*.local
+.env.production
+*.tsbuildinfo
+*.docx
+
+
+# Secrets — never commit (keep the template)
+.env.*
+!.env.example
+*adminsdk*.json
+*service-account*.json
+*serviceAccount*.json
+*credentials*.json
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Firebase emulator logs
+firestore-debug.log
+firebase-debug.log
+ui-debug.log
+
+# Build / tooling output
+/out/
+/coverage/
+.vercel/
+.firebase/
+*.log
+.DS_Store
+Thumbs.db
+
+# School data exports / backups — never commit real records
+backups/
+*.backup.json
